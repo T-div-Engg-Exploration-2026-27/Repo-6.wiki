@@ -1,0 +1,1 @@
+INTRODUCTION:  A mechanical smart lamp is a lighting device designed to provide proper illumination for students during studying, especially at night. It has an adjustable mechanism to change the direction and height of the light. It aims to save energy, ensure safety, and provide a user-friendly, durable, and affordable lighting solution.
