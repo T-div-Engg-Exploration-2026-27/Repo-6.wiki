@@ -1,17 +1,16 @@
-# BILL OF MATERIALS – MECHANICAL SMART LAMP
-
-| Sl. No. | Part Name / Drawing | Person Responsible | Name of Material | Specification | Qty | Fabrication Process |
-|---------|---------------------|--------------------|------------------|---------------|-----|---------------------|
-| 1 | Base | Team Member  | 3-D print / Acrylic | Rectangular base | 1 | Cutting and drilling |
-| 2 | Scissor Arms | Team Member  | Acrylic | Equal length flat links | 8 | Cutting and drilling |
-| 3 | Pivot Pins | Team Member  | Steel | Pin joints | 12 | Turning and cutting |
-| 4 | Nuts and Bolts | Team Member  | Stainless Steel | M4 / M5 | 12 | Standard component |
-| 5 | LED Light | Team Member  | LED | Low voltage LED | 1 | Standard component |
-| 6 | Controller (ESP32) | Team Member  | Electronic PCB | ESP32 development board | 1 | Standard component |
-| 7 | PIR Motion Sensor | Team Member  | Electronic Component | Motion detection sensor | 1 | Standard component |
-| 8 | Light Sensor | Team Member  | Electronic Component | Ambient light sensor | 1 | Standard component |
-| 9 | Servo Motor (MG995) | Team Member  | Metal / Electronic | MG995 servo motor | 1 | Standard component |
-| 10 | Breadboard | Team Member  | Plastic / Copper | Solderless breadboard | 1 | Standard component |
-| 11 | Jumper Wires | Team Member  | Copper / PVC | Connecting wires | 23 | Standard component |
-| 12 | Battery Pack | Team Member | Battery / Plastic | 4-cell battery holder | 1 | Standard component |
-| 13 | Resistors | Team Member  | Carbon Film | As per circuit | 2 | Standard component |
+| **Sl. No.** | **Part Name / drawing** | **Person Responsible** | **Name of the material** | **Specification** | **Qty** | **Fabrication process if needed** |
+| :---------: | :---------------------: | :--------------------: | :----------------------: | :---------------: | :-----: | :-------------------------------: |
+| 1 | Base housing and slotted cover | Team Member | 3D-printing filament | Houses the motor, racks and electronics. The cover has slots for the two moving sliders. | 1 set | 3D-print the housing and cover from the CAD model. |
+| 2 | Scissor linkage arms | Team Member | Acrylic sheet | Each arm is 104 × 14 mm with three Ø4 mm pivot holes. The two outer hole centres are each 45 mm from the centre hole. | 10 arms | Cut the arm profiles and pivot holes from acrylic sheet. Smooth the edges. |
+| 3 | Linkage pivot sleeves | Team Member | Acrylic sleeves | One sleeve per arm-to-arm joint. Size each sleeve to fit the Ø4 mm pivot hole and allow the arms to rotate freely. | 13 sleeves | Cut sleeves to the required joint width and deburr the ends. |
+| 4 | Slider pivot and mounting hardware | Team Member | Screws and spacer sleeves | Two screw-and-sleeve sets connect the lower arms to the sliders. Additional fasteners secure the motor, cover and electronics tray. | 2 slider sets + mounting hardware as per CAD | Select screw and sleeve lengths to suit each mounting point. |
+| 5 | Slider carriages and guides | Team Member | 3D-printing filament | Two carriages travel along guides in the base. Each carriage connects one rack to one lower scissor arm. | 2 carriages + 1 guide set | 3D-print the carriages and guides. Check that both carriages slide freely. |
+| 6 | Opposed gear racks | Team Member | 3D-printing filament | Two straight racks mesh with opposite sides of the same pinion. Both racks must have the same tooth pitch as the pinion. | 2 racks | 3D-print the matched racks and secure one to each slider carriage. |
+| 7 | Drive pinion | Team Member | 3D-printing filament | Pinion sized to mesh with both racks, with a hub that fits the geared motor output shaft. | 1 pinion | 3D-print the pinion and secure its hub to the motor shaft. |
+| 8 | DC geared motor and mount | Team Member | DC geared motor and 3D-printed mount | A fixed, reversible DC geared motor drives the pinion. Select the motor torque for the assembled lift. | 1 motor + 1 mount | Purchase the motor. 3D-print the mount and fasten it inside the base. |
+| 9 | Travel limit switches | Team Member | Lever-operated microswitches | One switch detects the fully raised position and the other detects the fully lowered position. | 2 switches | Mount the switches where the slider actuates them at the two travel limits. |
+| 10 | ESP32 control assembly and tray | Team Member | ESP32 development board, reversible DC motor driver and acrylic sheet | The ESP32 controls the lift through an H-bridge driver sized for the motor. The boards sit on an acrylic tray inside the base. | 1 ESP32 + 1 driver + 1 tray | Cut and drill the acrylic tray. Mount the boards using screws and sleeves. |
+| 11 | Scissor-arm lighting | Team Member | Colour-adjustable LED strip, compatible LED driver and flexible wire | Dimmable LED sections run along the acrylic arms. Flexible wire connects the sections across the moving joints. | 1 lighting set | Cut the strip at its marked cut points. Fit the sections to the arms and leave wire slack at each pivot. |
+| 12 | User controls | Team Member | ON/OFF switch, brightness slider and control buttons | Base-mounted controls switch the light on or off, vary brightness, select the light colour and raise or lower the lamp. | 1 control set | Fit the controls into the openings in the printed base. |
+| 13 | Rechargeable power and USB-C charging assembly | Team Member | Protected rechargeable battery pack, matching USB-C charging module and voltage regulator as required | Supplies the LEDs, motor and controller. Select battery capacity from measured power consumption for the target of more than 36 hours per charge. | 1 power set | Mount the components in the base with the USB-C port accessible. |
+| 14 | Battery-status display | Team Member | Display module and compatible battery-level sensing circuit | Shows the remaining battery level and displays a low-battery warning. | 1 display + 1 sensing circuit | Fit the display into the base and connect it to the controller. |
